@@ -30,8 +30,11 @@
           <h1 class="disp">上地 陵大</h1>
           <p class="reading mono">うえち りょうた</p>
           <p class="role disp">Game Designer / <em>遊びを考え、実装まで確かめる</em></p>
+          <p class="course-note">
+            <span class="course-note-tag">専攻と志望</span> ゲームプログラムコースで学びながら、<strong>ゲームデザイナー</strong>を目指しています。
+          </p>
           <p class="pitch">自分で多くを考えて動かすゲームが好きで、Overwatch、ストリートファイター6、デュエル・マスターズをよく遊んでいます。プレイヤーが選択肢を考え、工夫して勝ち筋を見つけていく遊びに魅力を感じ、自分でもそんな遊びを作りたいと考えるようになりました。TYPE-MOON作品もよく遊んでおり、「月姫」「魔法使いの夜」「FGO」の中でも、「魔法使いの夜」はストーリーも登場人物も一番好きです。</p>
-          <p class="pitch">チームでのゲーム制作では、パズルのマップ考案、チュートリアル設計、敵の行動設計を担当してきました。考えた遊びを自分で実装し、実際に動かして確かめられることが強みです。現在はUnityでの制作も行っています。</p>
+          <p class="pitch">チームでのゲーム制作では、パズルのマップ考案、チュートリアル設計、敵の行動設計を担当してきました。プログラミングを学んできたからこそ、考えた遊びを自分で実装し、実際に動かして確かめられることが強みです。現在はUnityでの制作も行っています。</p>
           <a class="goto" href="#works">作品を見る</a>
         </div>
       </section>
@@ -86,25 +89,30 @@
             <h2 class="disp">Works</h2>
             <span>作品</span>
           </div>
-           <article class="work">
+          <!-- 主役：野球しようぜ！ -->
+          <article class="work work-featured">
+            <span class="featured-tag disp">FEATURED　企画から担当</span>
             <div class="work-head">
               <h3 class="work-title">
-                <a class="goto has-preview" href="UechiRyota_Portfolio/Portfolio/Uechi Ryota_YakyuYarouze/site/work_05.html">
-                  野球しようぜ！ <img class="preview-img" src="UechiRyota_Portfolio/images/work_01/YakyuYarouze.png" alt="">
+                <a class="goto has-preview" href="UechiRyota_Portfolio/Portfolio/Uechi Ryota_YakyuSiyouze/site/work_05.html"> 野球しようぜ！ <img
+                    class="preview-img" src="UechiRyota_Portfolio/images/work_01/YakyuYarouze.png" alt="">
                 </a>
               </h3>
-              <span class="work-role mono">Unity / C#・チーム開発（窓の破砕・演出・UI）</span>
+              <span class="work-role mono">Unity / C#・チーム開発（企画・窓の破砕・演出・UI）</span>
             </div>
             <p class="work-desc">
-              野球ボールで校舎の窓を割っていく、爽快感をコンセプトにした3Dゲーム。ボロノイ分割で窓を砕く処理を担当し、破片の生成を数フレームに分けて、割れる瞬間の負荷を抑えました。割れた窓の数で評価が上がる演出やカメラ・カットインも担当し、調整はコードを触らずInspectorやScriptableObjectから行える形にしています。<br>※ 本作はベータ版までの制作です。</p>
+              野球ボールで校舎の窓を割っていく、爽快感をコンセプトにした3Dゲーム。企画書・仕様書の段階から自分で考え、ボロノイ分割で窓を砕く処理を担当しました。破片の生成を数フレームに分けて、割れる瞬間の負荷を抑えています。割れた窓の数で評価が上がる演出やカメラ・カットインも担当し、調整はコードを触らずInspectorやScriptableObjectから行える形にしました。<br>※
+              本作はベータ版までの制作です。</p>
             <ul class="tags mono">
               <li>Unity</li>
               <li>C#</li>
+              <li>企画書・仕様書</li>
               <li>ボロノイ分割</li>
               <li>パフォーマンス改善</li>
               <li>UI演出</li>
               <li>エディタ拡張</li>
             </ul>
+            <a class="featured-link" href="UechiRyota_Portfolio/Portfolio/Uechi Ryota_YakyuSiyouze/site/work_05.html#planning">企画書・仕様書を見る →</a>
           </article>
           <article class="work">
             <div class="work-head">
@@ -145,7 +153,13 @@
               <li>C++</li>
             </ul>
           </article>
-          <article class="work">
+             <div class="tech-group">
+      <div class="tech-head">
+        <h3 class="disp">Tech Studies</h3>
+        <span>技術検証・基礎学習</span>
+      </div>
+      <p class="tech-lead">ゲームプログラムコースで取り組んだ、技術面の作品です。</p>
+          <article class="work work-tech">
             <div class="work-head">
               <h3 class="work-title">
                 <a class="goto has-preview" href="UechiRyota_Portfolio/Portfolio/MultiPlay/site/work_01.html">
@@ -164,7 +178,7 @@
               <li>Input System</li>
             </ul>
           </article>
-          <article class="work">
+          <article class="work work-tech">
             <div class="work-head">
               <h3 class="work-title">
                 <a class="goto has-preview" href="UechiRyota_Portfolio/Portfolio/OpenGL/site/work_01.html">
@@ -184,9 +198,10 @@
               <li>物理演算</li>
             </ul>
           </article>
+          </div>
           <p class="note">※ 現在5作品を掲載中。今後も制作物を追加予定です。</p>
-        </div>
-      </section>
+          </div>
+          </section>
       <section id="motivation">
         <div class="wrap motivation">
           <div class="sec-head">
