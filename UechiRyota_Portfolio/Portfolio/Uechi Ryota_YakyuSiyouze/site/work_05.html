@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- ★ゲーム名が決まったら、<title> と h1 を書き換える -->
+        <title>野球しようぜ！</title>
+        <link rel="stylesheet" href="../css/Work_05.css">
+    </head>
+    <body>
+        <div class="top">
+            <h1> 野球しようぜ！ </h1>
+        </div>
+        <div class="beta-notice" role="note"
+            style="max-width:960px;margin:16px auto;padding:12px 16px;border:1px solid #E6B422;border-left:6px solid #E6B422;background:#FFF8E1;color:#5C4400;font-size:0.95rem;line-height:1.7;border-radius:4px;box-sizing:border-box;">
+            <strong>【ご注意】ベータ版の作品です</strong><br>
+            本作は現在ベータ版までの制作となっており、完成版ではありません。<br>
+            未実装の機能や調整中の部分、不具合が含まれている場合があります。
+        </div>
+        <a class="planning-jump" href="#planning">
+    <span class="planning-jump-tag">発案・企画</span>
+    この作品は、企画書・仕様書の段階から私が考えました
+    <span class="planning-jump-arrow">企画書を見る ▼</span>
+    </a>
+        <div class="overview">
+            <h2> 作品概要 </h2>
+            <p>ストレスがたまった主人公が、校舎の窓を野球ボールで割っていく、 <br>爽快感をコンセプトに制作した3Dゲームです。 <br>操作は、照準を合わせる、トスを上げる、バットを振るの3つです。
+                <br>狙った窓にボールを当てて、窓が砕け散る気持ちよさを楽しめます。 <br>割った窓が増えると、画面右上の評価(E～???)が上がり、 <br>遊び終わると、割った枚数とそれに応じたスタンプが押されます。
+            </p>
+            <div class="image_margin">
+                <img src="../images/work_05/TitleImage.png" class="TitleImage" alt="タイトル画面">
+                <img src="../images/work_05/InGame.png" class="InGameImage" alt="ゲームメイン画面">
+            </div>
+        </div>
+        <div class="detail-list">
+            <div class="detail">
+                <h3> ゲームジャンル </h3>
+                <p> 3D爽快ストレス発散ゲーム </p>
+            </div>
+            <div class="detail">
+                <h3> 開発環境・使用言語 </h3>
+                <p> Unity 2022.3,C#,Visual Studio </p>
+            </div>
+            <div class="detail">
+                <h3> 制作期間 </h3>
+                <p> 2ヶ月 </p>
+            </div>
+            <div class="detail">
+                <h3> 作成人数 </h3>
+                <p> 3人 </p>
+            </div>
+            <div class="detail">
+                <h3> 担当部分 </h3>
+                <p><strong class="mark-self">企画立案・仕様書作成</strong><br>トスゲージUI<br> ボタン演出<br> リザルトUI<br> 窓の破砕処理と演出 <br> 評価(E〜SSS)の表示と演出 <br> カメラとカットインの演出 <br>バットのヒット判定UI</p>
+            </div>
+            <div class="detail">
+                <h3> 参考・素材 </h3>
+                <p><a href="https://baba-s.hatenablog.com/entry/2019/02/07/090000"> 窓の破砕:Oskar
+                        Sigvardsson氏のボロノイ分割コード(MIT)を<br>元に拡張</a>
+                    <br><a href="https://audiostock.jp/"> 音素材:オーディオテクニカ</a>
+                    <br><a href="https://kenmko.booth.pm/items/7003619"> 校舎モデル:kenmko氏の校舎3Dモデルを使用</a>
+                </p>
+            </div>
+            <div class="detail">
+                <h3> 各URL </h3>
+                <p class="link-list">
+                    <a href="#">作品紹介動画</a>
+                    <a href="#">作品パッケージファイル</a>
+                    <a href="#">作品プロジェクトファイル</a>
+                </p>
+            </div>
+        </div>
+        <hr>
+<div class="planning" id="planning">
+    <span class="planning-badge">発案・企画　上地 陵大</span>
+    <h2> 企画書・仕様書 </h2>
+    <p class="planning-lead">
+        制作に入る前に、「何を作るのか」「なぜ作るのか」を<br>
+        企画書と仕様書にまとめました。<br>
+        <strong>コンセプトとゲームの流れは、私が中心となって考えたものです。</strong>
+    </p>
+    <ul class="planning-points">
+        <li>
+            <span class="planning-points-label">コンセプト</span>
+            普段やってはいけないことを、爽快感を加えて短時間で行えるゲーム。
+            「背徳感と爽快感」を感じてもらうことを狙いにしました。
+        </li>
+        <li>
+            <span class="planning-points-label">ターゲット</span>
+            12〜25歳。短時間で1プレイが終わる作りにしました。
+        </li>
+        <li>
+            <span class="planning-points-label">ゲームの流れ</span>
+            照準を窓に合わせ、メーターを止めて発射し、
+            制限時間内に窓を割ってスコアを稼ぐ流れを設計しました。
+        </li>
+    </ul>
+    <div class="image_margin">
+        <img src="../images/work_05/Kikaku_01.png" class="InGameImage" alt="企画書(企画背景・制作物の内容)">
+        <img src="../images/work_05/Kikaku_02.png" class="InGameImage" alt="企画書(制作物のイメージ)">
+        <img src="../images/work_05/Shiyou_01.png" class="InGameImage" alt="仕様書(コンセプト・ゲームルール)">
+    </div>
+    <p class="code-note">※ 画像をタップすると拡大できます。企画書の段階から、制作の中で仕様が変わった部分もあります。</p>
+    <div class="planning-links">
+        <a href="../docs/Kikaku.pdf">企画書(PDF)</a>
+        <a href="../docs/Shiyou.pdf">仕様書(PDF)</a>
+    </div>
+</div>
+        <hr>
+        <div class="reason">
+            <h2> 制作背景 </h2>
+            <p> 野球ボールを打って窓を割るという、分かりやすい遊びの作品を、 <br>Unityで形にしたいと考えて、この作品を作りました。
+                <br>「壊す気持ちよさ」を、窓の割れ方、音、スローモーション、カメラの見せ方で <br>どこまで伝えられるかを、制作のテーマにしました。</p>
+        </div>
+        <hr> 　　　<div class="try">
+            <h2> こだわったところ </h2>
+            <p> 今回特にこだわったところは、割った窓を映すカメラ演出です。
+                <br>ゲームのメインである窓を割るところにこだわるべきだと考えました。 
+                <br>最初はボールを追いかけるだけのカメラで、一枚目を割った瞬間は見えやすいのですが、
+                <br>それ以降の窓が見えにくかったため
+                <br>割った窓に合わせてカメラを切り替えるようにしました。
+                <br>ただ、これだと画面の切り替わりが速すぎて
+                <br>何が起こっているのか分かりにくく、画面酔いがするとの報告が上がりました。
+                <br>そこで、プレイ画面を切り替えず背景とし、
+                <br>割った窓ごとの映像を小さい枠で重ねて出す形に作り直しました。</p>
+            <p> 窓の近くにはカメラを事前に置いておき、窓が割れた通知を受け取ると、
+                 <br>その窓を映すカメラを選んで、映像を右上、右下、左下、左上の順に表示します。
+                <br>表示が終わった枠は、評価に向かって飛んでいき、ぶつかる演出を行います。
+            </p>
+        </div>
+        <hr>
+        <div class="ingenuity">
+            <h2> 工夫したこと </h2>
+            <h3> プログラマーがいなくても調整できるようにしたこと </h3>
+            <p> ゲームの調整は、遊びながら何度も数値を変えて行うため、 <br>コードを触らなくても調整できるようにしました。 <br>窓の割れ方、評価の区切りと色、スタンプの文字など、
+                <br>調整したい項目は、InspectorやScriptableObjectから変えられます。 <br>また、UIを自動で作るエディタ拡張や、 <br>再生中に演出を確かめられる機能も用意しました。</p>
+            <hr>
+            <h3> 窓が割れたことを、通知で伝える設計 </h3>
+            <p> 窓は、割れたことを通知するだけにしています。 <br>スコア、評価の表示、カメラの演出は、その通知を受け取って動くため、 <br>窓の処理を変えずに、機能を足したり外したりできます。</p>
+            <h3 class="code-caption">コード抜粋:窓側の通知と、スコア側の受け取り</h3>
+            <div class="code-block">
+                <pre><code>// 窓側:割れたことを通知するだけ(スコアなどの存在は知らない)
+public static event System.Action&lt;WindowBreakInfo&gt; OnWindowBroken;
+
+OnWindowBroken?.Invoke(new WindowBreakInfo
+{
+    Window = this,
+    PiecesFell = piecesFall,
+    ImpactSpeed = lastImpactSpeed,
+    Point = lastImpactPoint
+});
+
+// スコア側:通知を受け取って、加点する
+private void OnEnable()
+{
+    BreakableSurface.OnWindowBroken += HandleWindowBroken;
+}</code></pre>
+            </div>
+            <hr>
+            <h3> 評価が割れて、次の評価が出る演出 </h3>
+            <p> 割った窓を映した映像が、右上の評価にぶつかって、少しずつヒビを入れます。 <br>一定の枚数になると、評価の文字が割れて、次の評価が出ます。 <br>評価の区切りと色は、設定から自由に変えられます。</p>
+            <div class="grade-row">
+                <span class="grade-chip" style="--chip:#9EA3B3;">E</span>
+                <span class="grade-chip" style="--chip:#5999E6;">D</span>
+                <span class="grade-chip" style="--chip:#40C79E;">C</span>
+                <span class="grade-chip" style="--chip:#A6E64D;">B</span>
+                <span class="grade-chip" style="--chip:#FAD133;">A</span>
+                <span class="grade-chip" style="--chip:#FF8C26;">S</span>
+                <span class="grade-chip" style="--chip:#F2404D;">SS</span>
+                <span class="grade-chip" style="--chip:#D959FF;">SSS</span>
+            </div>
+            <div class="image_margin">
+                <video src="../images/work_05/Video.mp4" class="Video" controls muted loop playsinline></video>
+            </div>
+        </div>
+        <hr>
+        <div class="learn">
+            <h2> 学んだこと </h2>
+            <p> 今回の制作で特に学んだのは、 
+                <br>わかりやすさはゲーム体験の気持ちよさに関係することです。
+                <br>窓が割れる際のカメラ演出を作る中で割る瞬間が見えやすくなるほど
+                <br>爽快感が感じられやすかったです。スコア関連の演出でもわかりやすさを重視すると 
+                <br>同じように気持ちよさを感じられました。<br>
+                <br>また、機能どうしを直接つなげず、通知でつなぐ設計の良さも学びました。
+                <br>機能を足すたびに、元の処理を直さなくてよくなり、 
+                <br>作る順番を変えても、壊れにくくなりました。 <br>
+                <br>初めてのUnityでの開発でしたが手触りはとてもよく感じられました。
+                <br>Unityでは実際に動かしながらの調整がしやすく、
+                <br>割れ方、スローモーション、音の大きさなどを、何度も調整しました。
+                <br>今後も、Unityの知識をつけていきたいと考えています。
+            </p>
+        </div>
+        <a href="../../../index.html" class="back-link"
+            onclick="if (history.length > 1) { history.back(); return false; }">前のページへ戻る</a>
+        <script src="../../../js/lightbox.js"></script>
+    </body>
+</html>
