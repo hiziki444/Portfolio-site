@@ -159,7 +159,7 @@ hr::after{
     justify-content: center;
     gap: 20px;
 }
-.TitleImage, .InGameImage{
+.TitleImage, .InGameImage, .ResultImage{
     max-width: 420px;
     width: 100%;
     height: auto;
