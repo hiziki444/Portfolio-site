@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Hijiki — Game Programmer Portfolio</title>
+    <title>Hijiki — Game Designer Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -19,18 +19,19 @@
           <a href="#works">作品</a>
           <a href="#skills">スキル</a>
           <a href="#motivation">志望動機</a>
-          <a href="#about">About</a>
+          <a href="#vision">Vision</a>
         </nav>
       </div>
     </header>
     <main>
-      <section class="hero">
+      <section class="hero" id="about">
         <div class="wrap">
           <p class="eyebrow disp mono">国際電子ビジネス専門学校 3年 — 就職活動用ポートフォリオ</p>
-          <h1 class="disp">上地陵大</h1>
-          <p class="role disp">Game Programmer / <em>Unreal Engine 5 × C++</em></p>
-                  <p class="pitch">自分で多くを考えて動かすゲームが好きで、Overwatch、ストリートファイター6、デュエル・マスターズをよく遊んでいます。TYPE-MOON作品もよく遊んでおり、「月姫」「魔法使いの夜」「FGO」の中でも、「魔法使いの夜」はストーリーも登場人物も一番好きです。</p>
-          <p class="pitch">ゲーム業界に貢献できるプログラマーを目指し、Unreal Engine 5（C++ / Blueprint）でのゲーム開発を中心に学んできました。チーム開発でのマルチプレイヤー実装から、OpenGL/GLUTを使った低レイヤーな描画・物理シミュレーションまで、幅広く技術を積み重ねています。現在はUnityも勉強しています。</p>
+          <h1 class="disp">上地 陵大</h1>
+          <p class="reading mono">うえち りょうた</p>
+          <p class="role disp">Game Designer / <em>遊びを考え、実装まで確かめる</em></p>
+          <p class="pitch">自分で多くを考えて動かすゲームが好きで、Overwatch、ストリートファイター6、デュエル・マスターズをよく遊んでいます。プレイヤーが選択肢を考え、工夫して勝ち筋を見つけていく遊びに魅力を感じ、自分でもそんな遊びを作りたいと考えるようになりました。TYPE-MOON作品もよく遊んでおり、「月姫」「魔法使いの夜」「FGO」の中でも、「魔法使いの夜」はストーリーも登場人物も一番好きです。</p>
+          <p class="pitch">チームでのゲーム制作では、パズルのマップ考案、チュートリアル設計、敵の行動設計を担当してきました。考えた遊びを自分で実装し、実際に動かして確かめられることが強みです。現在はUnityでの制作も行っています。</p>
           <a class="goto" href="#works">作品を見る</a>
         </div>
       </section>
@@ -41,19 +42,32 @@
             <span>スキル</span>
           </div>
           <div class="skill-group">
-            <h3>言語</h3>
+            <h3>ゲームデザイン</h3>
+            <ul>
+              <li>パズル・マップの考案</li>
+              <li>チュートリアル設計</li>
+              <li>敵の行動設計（ビヘイビアツリー）</li>
+              <li>UIアニメーションによる説明設計</li>
+              <li>Niagara</li>
+              <li>カメラ演出</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>実装</h3>
             <ul>
               <li>C++</li>
               <li>Blueprint</li>
               <li>OpenGL</li>
               <li>GLUT</li>
               <li>html/css</li>
+              <li>C#</li>
             </ul>
           </div>
           <div class="skill-group">
             <h3>エンジン / API</h3>
             <ul>
               <li>Unreal Engine 5</li>
+              <li>Unity 2022</li>
             </ul>
           </div>
           <div class="skill-group">
@@ -61,7 +75,6 @@
             <ul>
               <li>ネットワーク同期 (Replication / RPC)</li>
               <li>Gameplay Ability System</li>
-              <li>AIビヘイビアツリー</li>
               <li>UMG UI設計</li>
             </ul>
           </div>
@@ -76,20 +89,60 @@
           <article class="work">
             <div class="work-head">
               <h3 class="work-title">
+                <a class="goto has-preview" href="UechiRyota_Portfolio/Portfolio/Uechi Ryota_GoGoRoadMaker_Portfolio/Uechi Ryota_Portfolio/site/work_01.html">
+                  Go! Go! Road Maker <img class="preview-img" src="UechiRyota_Portfolio/images/work_01/InGame_image.png" alt="">
+                </a>
+              </h3>
+              <span class="work-role mono">C++・チーム開発（マップ考案・チュートリアル設計）</span>
+            </div>
+            <p class="work-desc">
+              木や岩を採取ツールで採取しながら道を繋げ、車をゴールまで導くパズルアクションゲーム。各マップの初期考案、チュートリアル全般、ステージ説明UIを担当しました。文章中心だった説明をアニメーション化し、見て理解できる形にすることで、チュートリアル時間を約半分以上短縮しました。</p>
+            <ul class="tags mono">
+              <li>パズルゲーム設計</li>
+              <li>マップ考案</li>
+              <li>チュートリアル設計</li>
+              <li>UIアニメーション</li>
+              <li>C++</li>
+            </ul>
+          </article>
+          <article class="work">
+            <div class="work-head">
+              <h3 class="work-title">
                 <a class="goto has-preview" href="UechiRyota_Portfolio/Portfolio/UechiRyota_Knight-of-Ruins_Portfolio/site/work_01.html">
                   Knight of Ruins <img class="preview-img" src="UechiRyota_Portfolio/images/work_01/KnightoFRuins.png" alt="">
                 </a>
               </h3>
-              <span class="work-role mono">UE5 / C++・チーム開発</span>
+              <span class="work-role mono">UE5 / C++・チーム開発（敵AI・チュートリアル）</span>
             </div>
             <p class="work-desc">
-              ゲーム業界の展示イベント出展を目標に、仲間3名と開発したアクションゲーム。チュートリアルの説明するUIと雑魚敵AI全般、Niagaraによる撃破演出などを担当しました。</p>
+              ゲーム業界の展示イベント出展を目標に、他仲間3名と開発したアクションゲーム。雑魚敵AI全般を担当し、索敵・攻撃・退避といった行動をノードとして分解しながら、状況に応じて自然に切り替わるよう調整を重ねました。ほかの仕事として、操作を説明するチュートリアルUIとNiagaraによる撃破演出も担当しました。</p>
             <ul class="tags mono">
-              <li>C++</li>
-              <li>Gameplay Ability System</li>
+              <li>敵行動設計</li>
               <li>AI Behavior Tree</li>
               <li>UMG</li>
               <li>Niagara</li>
+              <li>Gameplay Ability System</li>
+              <li>C++</li>
+            </ul>
+          </article>
+          <article class="work">
+            <div class="work-head">
+              <h3 class="work-title">
+                <a class="goto has-preview" href="UechiRyota_Portfolio/Portfolio/Uechi Ryota_YakyuYarouze/site/work_05.html">
+                  野球やろうぜ！ <img class="preview-img" src="UechiRyota_Portfolio/images/work_01/YakyuYarouze.png" alt="">
+                </a>
+              </h3>
+              <span class="work-role mono">Unity / C#・チーム開発（窓の破砕・演出・UI）</span>
+            </div>
+            <p class="work-desc">
+              野球ボールで校舎の窓を割っていく、爽快感をコンセプトにした3Dゲーム。ボロノイ分割で窓を砕く処理を担当し、破片の生成を数フレームに分けて、割れる瞬間の負荷を抑えました。割れた窓の数で評価が上がる演出やカメラ・カットインも担当し、調整はコードを触らずInspectorやScriptableObjectから行える形にしています。<br>※ 本作はベータ版までの制作です。</p>
+            <ul class="tags mono">
+              <li>Unity</li>
+              <li>C#</li>
+              <li>ボロノイ分割</li>
+              <li>パフォーマンス改善</li>
+              <li>UI演出</li>
+              <li>エディタ拡張</li>
             </ul>
           </article>
           <article class="work">
@@ -101,32 +154,14 @@
               </h3>
               <span class="work-role mono">UE5 / 個人検証</span>
             </div>
-          <p class="work-desc"> ローカル2人プレイとオンライン対戦の両立を検証したマルチプレイ基盤。ListenServer/Client構成でのネットワーク同期、Replicated変数とMulticast
-            RPCの使い分けに加え、1台のPCで2人が同時に操作できるよう、サーバー側かクライアント側かの判定に応じてキーボードとゲームパッドの入力を自動で振り分ける仕組みを実装しました。</p>
+            <p class="work-desc">
+              ローカル2人プレイとオンライン対戦の両立を検証したマルチプレイ基盤。ListenServer/Client構成でのネットワーク同期に加え、1台のPCで2人が同時に操作できるよう、キーボードとゲームパッドの入力を自動で振り分ける仕組みを実装しました。対戦ゲームの土台となる部分を、自分で組んで確かめた作品です。</p>
             <ul class="tags mono">
               <li>Blueprint</li>
               <li>Networking</li>
               <li>Replication</li>
               <li>RPC</li>
               <li>Input System</li>
-            </ul>
-          </article>
-          <article class="work">
-            <div class="work-head">
-              <h3 class="work-title">
-                <a class="goto has-preview" href="UechiRyota_Portfolio/Portfolio/Uechi Ryota_GoGoRoadMaker_Portfolio/Uechi Ryota_Portfolio/site/work_01.html">
-                  Go! Go! Road Maker <img class="preview-img" src="UechiRyota_Portfolio/images/work_01/InGame_image.png" alt="">
-                </a>
-              </h3>
-              <span class="work-role mono">C++・チーム開発</span>
-            </div>
-            <p class="work-desc">
-              木や岩を採取ツールで採取しながら道を繋げ、車をゴールまで導くパズルアクションゲーム。チュートリアル全般とステージ説明UI、各マップの初期考案を担当し、文章中心だった説明をアニメーション化することでチュートリアル時間を約半分に短縮しました。</p>
-            <ul class="tags mono">
-              <li>C++</li>
-              <li>パズルゲーム設計</li>
-              <li>チュートリアルUI</li>
-              <li>UIアニメーション</li>
             </ul>
           </article>
           <article class="work">
@@ -149,7 +184,7 @@
               <li>物理演算</li>
             </ul>
           </article>
-          <p class="note">※ 現在4作品を掲載中。今後も制作物を追加予定です。</p>
+          <p class="note">※ 現在5作品を掲載中。今後も制作物を追加予定です。</p>
         </div>
       </section>
       <section id="motivation">
@@ -158,37 +193,50 @@
             <h2 class="disp">Motivation</h2>
             <span>志望動機</span>
           </div>
-          <p class="lead">自分の書いたコードが、意思を持っているかのようにキャラクターを動かす瞬間に、いちばんのやりがいを感じます。</p>
+          <p class="lead">プレイヤーが「どうしよう」と考えて動き出す、<br>その遊びを自分の手で作りたいです。</p>
           <p>
-            小学生の頃、ITイベントで体験したゲームをきっかけに、ゲーム制作という仕事に強く惹かれました。専門学校でUnreal
-            Engine 5とC++を学ぶ中で、自分の書いたコードがすぐに動きへと変わる面白さに魅了され、この道を志すようになりました。
+            小学生の頃、ITイベントで体験したゲームをきっかけに、
+            ゲームクリエイターという仕事に強く惹かれました。専門学校でUnreal
+            Engine 5とC++を学ぶ中で、
+            自分の考えたものがすぐに動いて遊べる形になる面白さに魅了され、
+            この道を志すようになりました。
           </p>
           <p>
-            直近では「Knight of Ruins」の開発でビヘイビアツリーを用いた雑魚敵AIを担当し、索敵・攻撃・退避といった行動をノードとして分解しながら、状況に応じて自然に切り替わるよう調整を重ねました。プレイヤーが操作しないキャラクターに「意思」を感じさせる難しさとおもしろさを実感し、今後はこの経験を活かして、より説得力のあるキャラクターの振る舞いを作れるプログラマーを目指しています。
+            「Go! Go! Road Maker」では、各マップの初期考案とチュートリアルを担当しました。
+            文章中心だった説明をアニメーションに置き換えることで、
+            チュートリアル時間を約半分に短縮でき、
+            遊び手にどう伝えるかで体験が大きく変わることを実感しました。
+            「Knight of Ruins」では雑魚敵AIを担当し、
+            プレイヤーが操作しないキャラクターに「意思」を感じさせる難しさとを学びました。
+          </p>
+          <p>
+            こうした経験から、
+            遊びの仕組みを考える側にも強く関心を持つようになりました。
+            実装の経験を活かし、
+            実現できるかどうかを意識しながら遊びを考えられるゲームデザイナーを目指しています。
           </p>
         </div>
       </section>
-     <section id="vision">
-  <div class="wrap motivation">
-    <div class="sec-head">
-      <h2 class="disp">Vision</h2>
-      <span>将来なりたい自分</span>
-    </div>
-    <p class="lead">学んだことを早いうちから仕事で活かし、少しでも早く任される技術者になりたいです。</p>
-    <p>
-      将来、様々なプログラミングの知識とノウハウを実務の中で身につけながら、
-      担当が全く違う人たちと一つのプロジェクトを完成させる経験を積みたいと考えています。
-      独立や管理よりも、専門学校で学んだことを最大限活かせる専門職として、
-      <br>現場で手を動かし続けられる技術者でありたいです。
-    </p>
-    <p>
-      そのために、今後は仕事で使えるプログラミング設計の知識をさらに増やし、
-      <br>状況に応じて活用法がすぐ思い浮かぶレベルまで身につけていきたいです。
-      <br>Knight of Ruinsで培った敵AI設計の経験を土台に、より複雑なAIやシステムにも挑戦しながら、
-      学んだことを腐らせず早く行動できるプログラマーを目指します。
-    </p>
-  </div>
-</section>
+      <section id="vision">
+        <div class="wrap motivation">
+          <div class="sec-head">
+            <h2 class="disp">Vision</h2>
+            <span>将来なりたい自分</span>
+          </div>
+          <p class="lead">学んだことを早いうちから仕事で活かし、少しでも早く任されるゲームデザイナーになりたいです。</p>
+          <p>
+            将来、様々な知識とノウハウを実務の中で身につけながら、
+            プログラマーやアーティストなど担当が全く違う人たちと一つのプロジェクトを完成させる経験を積みたいと考えています。
+            <br>現場で手を動かし続けながら、遊びを形にしていけるデザイナーでありたいです。
+          </p>
+          <p>
+            そのために、今後はゲームの仕組みや遊びの設計についての知識をさらに増やし、
+            <br>状況に応じて、遊びの工夫がすぐ思い浮かぶレベルまで身につけていきたいです。
+            <br>Go! Go! Road MakerとKnight of Ruinsで培った、パズル・チュートリアル・敵行動の設計経験を土台に、より複雑な遊びにも挑戦しながら、
+            学んだことを腐らせず早く行動できるゲームデザイナーを目指します。
+          </p>
+        </div>
+      </section>
     </main>
     <footer>
       <div class="wrap">
