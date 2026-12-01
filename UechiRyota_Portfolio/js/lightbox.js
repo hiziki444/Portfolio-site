@@ -1,39 +1,30 @@
-// .image_margin 内の画像をタップ（クリック）すると拡大表示するライトボックス。
-// 各作品ページの </body> 直前に <script src="../js/lightbox.js"></script> を追加するだけで動きます。
 (function () {
-  function ensureLightbox() {
-    var lb = document.querySelector('.lightbox');
-    if (!lb) {
-      lb = document.createElement('div');
-      lb.className = 'lightbox';
-      var img = document.createElement('img');
-      img.alt = '';
-      lb.appendChild(img);
-      document.body.appendChild(lb);
-    }
-    return lb;
+  // 拡大表示用の枠を、ページに1つだけ作る
+  var box = document.createElement('div');
+  box.className = 'lightbox';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  var big = document.createElement('img');
+  box.appendChild(big);
+  document.body.appendChild(box);
+
+  function close() {
+    box.classList.remove('is-open');
+    big.removeAttribute('src');
   }
 
-  document.addEventListener('DOMContentLoaded', function () {
-    var lightbox = ensureLightbox();
-    var lightboxImg = lightbox.querySelector('img');
+  document.addEventListener('click', function (e) {
+    var img = e.target.closest('.TitleImage, .InGameImage, .ResultImage');
+    if (img) {
+      big.src = img.currentSrc || img.src;
+      big.alt = img.alt;
+      box.classList.add('is-open');
+    } else if (box.classList.contains('is-open')) {
+      close();
+    }
+  });
 
-    document.querySelectorAll('.image_margin img').forEach(function (img) {
-      img.addEventListener('click', function () {
-        lightboxImg.src = img.currentSrc || img.src;
-        lightboxImg.alt = img.alt || '';
-        lightbox.classList.add('is-open');
-      });
-    });
-
-    lightbox.addEventListener('click', function () {
-      lightbox.classList.remove('is-open');
-    });
-
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') {
-        lightbox.classList.remove('is-open');
-      }
-    });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') close();
   });
 })();
